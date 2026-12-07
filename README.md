@@ -36,9 +36,6 @@ class Engineer:
         return "I turn raw data streams into reliable backend services."
 ```
 
-
-> Everything runs in containers, so the whole stack comes up with one command.
-
 ---
 
 ## 🚀 Projects
@@ -70,19 +67,20 @@ A hands-on lab for CI/CD pipelines, containerization and deployment.
 
 ---
 
-## 🧰 Stack, written as infrastructure
+## `$ cat stack.py`
 
-```yaml
-# stack.yml
-languages:   [Java, Python, PHP, JavaScript]
-backend:     [Spring Boot, FastAPI, Laravel]
-data:        [PostgreSQL, MySQL, TimescaleDB]
-messaging:   [MQTT]
-cloud:       [AWS, Docker, Kubernetes]
-ci_cd:       [Jenkins, GitHub Actions]
-os:          Linux
-api_design:  [OpenAPI, Swagger]
-versioning:  Git
+```python
+stack = {
+    "languages":  ["Java", "Python", "PHP", "JavaScript"],
+    "backend":    ["Spring Boot", "FastAPI", "Laravel"],
+    "data":       ["PostgreSQL", "MySQL", "TimescaleDB"],
+    "messaging":  ["MQTT"],
+    "cloud":      ["AWS", "Docker", "Kubernetes"],
+    "ci_cd":      ["Jenkins", "GitHub Actions"],
+    "os":         "Linux",
+    "api_design": ["OpenAPI", "Swagger"],
+    "versioning": "Git",
+}
 ```
 
 <details>
@@ -113,26 +111,40 @@ versioning:  Git
 
 ---
 
-## 🎓 Education, as a commit history
+## `$ cat education.py`
 
-```text
-* a3f9c21 (HEAD -> master)  2025 - now   Master of Excellence, Software Engineering
-|                           Ibn Zohr University, Faculty of Sciences, Agadir
-* 7d1be08                   2024 - 2025  Licence of Excellence, Software Engineering
-|                           Ibn Zohr University
-* 1c04e5a                   2022 - 2024  DUT, Computer Science
-                            EST Guelmim
+```python
+education = [
+    {
+        "period": "2025 - now",
+        "degree": "Master of Excellence in Software Engineering",
+        "school": "Ibn Zohr University, Faculty of Sciences, Agadir",
+    },
+    {
+        "period": "2024 - 2025",
+        "degree": "Licence of Excellence in Software Engineering",
+        "school": "Ibn Zohr University",
+    },
+    {
+        "period": "2022 - 2024",
+        "degree": "DUT in Computer Science",
+        "school": "EST Guelmim",
+    },
+]
 ```
 
 ---
 
-## 🎯 Currently
+## `$ python status.py`
 
-| | |
-|---|---|
-| 🟢 **Status** | Open to a **PFE internship, 2027** |
-| 🧪 **Exploring** | Event-driven design, observability, Kubernetes deployments |
-| 📍 **Based in** | Agadir, Morocco (open to remote and relocation) |
+```python
+status = {
+    "available_for": "PFE internship, 2027",
+    "exploring":     ["event-driven design", "observability", "Kubernetes deployments"],
+    "based_in":      "Marrakech, Morocco",
+    "open_to":       ["remote", "relocation"],
+}
+```
 
 ---
 
@@ -142,6 +154,9 @@ versioning:  Git
 
 [tagarte.github.io](https://tagarte.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abdessadek-tagarte-bb79a22a/) &nbsp;·&nbsp; [@Tagarte](https://github.com/Tagarte)
 
-<sub>`while (alive) { build(); learn(); improve(); }`</sub>
-
 </div>
+
+```python
+while alive:
+    build(); learn(); improve()
+```
