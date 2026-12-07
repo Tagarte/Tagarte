@@ -1,32 +1,28 @@
 
-<!--
-  Abdessadek TAGARTE | GitHub Profile README
--->
-
 <div align="center">
 
 # Abdessadek TAGARTE
 
 ### Software Engineering Master's Student
 
-**Backend Development · Cloud Computing · DevOps**
+**Backend Engineering | Cloud Computing | DevOps**
 
-Building reliable applications and exploring distributed systems,
-cloud infrastructure and automation.
+Building backend applications, exploring distributed systems
+and learning cloud infrastructure and automation.
 
-<br/>
+<br>
 
 <a href="https://tagarte.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
 </a>
 <a href="https://www.linkedin.com/in/abdessadek-tagarte-bb79a22a/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 <a href="https://github.com/Tagarte">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-<br/><br/>
+<br><br>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Tagarte&style=flat&color=2563EB)
 
@@ -34,25 +30,21 @@ cloud infrastructure and automation.
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Software Engineering Master's student at **Ibn Zohr University**, Agadir, Morocco.
+I'm a Software Engineering Master's student at **Ibn Zohr University**, Faculty of Sciences, Agadir, Morocco.
 
-My main interests are backend engineering, distributed systems,
-cloud computing and DevOps practices.
+My interests include backend engineering, distributed systems, cloud computing and DevOps.
 
-I enjoy designing backend services, building APIs, containerizing
-applications and exploring automation and deployment workflows.
-
-- 🎓 Master's Degree in Software Engineering
-- 💻 Focus: Backend Development & Distributed Systems
-- ☁️ Exploring: Cloud Computing & DevOps
-- 🔭 Currently working on: Distributed IoT Supervision Platform
-- 🎯 Looking for: PFE Internship 2027
+- 🎓 Master's student in Software Engineering
+- 💻 Focus: Backend Development and Distributed Systems
+- ☁️ Interests: Cloud Computing and DevOps
+- 🔭 Current project: Distributed IoT Supervision Platform
+- 🎯 Seeking a PFE Internship – 2027
 
 ---
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 **Programming Languages**
 
@@ -83,7 +75,7 @@ applications and exploring automation and deployment workflows.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-**Tools & Practices**
+**Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
@@ -91,31 +83,27 @@ applications and exploring automation and deployment workflows.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
 ### 📡 IoT Distributed Supervision Platform
 
-A distributed monitoring platform designed to collect and manage
-IoT telemetry through a backend architecture.
+A distributed IoT monitoring platform designed to collect and manage telemetry through a backend architecture.
 
 **Technologies:** Python, FastAPI, MQTT, Docker, TimescaleDB.
 
-[Explore Repository →](https://github.com/Tagarte/iot-supervision-platform)
+[View Repository →](https://github.com/Tagarte/iot-supervision-platform)
 
 ### ⚙️ DevOps Lab
 
-A practical DevOps laboratory focused on CI/CD automation,
-containerization and application deployment.
+A practical DevOps laboratory focused on CI/CD pipelines, containerization and application deployment.
 
 **Technologies:** Jenkins, Docker, Kubernetes, AWS.
 
-[Explore Repository →](https://github.com/Tagarte/devops-lab)
+[View Repository →](https://github.com/Tagarte/devops-lab)
 
-<<<<<<< HEAD
-=======
 ---
 
-## Education
+## 🎓 Education
 
 **Master of Excellence in Software Engineering**  
 Ibn Zohr University – Faculty of Sciences, Agadir  
@@ -128,40 +116,32 @@ Ibn Zohr University
 **Diploma of University Technology (DUT) in Computer Science**  
 EST Guelmim  
 2022 – 2024
->>>>>>> 7e89497 (docs: update GitHub profile README)
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tagarte&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tagarte&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tagarte&layout=compact&theme=github_dark&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tagarte&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
 
 </div>
 
 ---
 
-## Let's Connect
-
-I'm always interested in software engineering, backend development,
-cloud technologies and DevOps opportunities.
+## 🌐 Let's Connect
 
 <div align="center">
 
-**Portfolio:** https://tagarte.github.io/
+**Portfolio:** [tagarte.github.io](https://tagarte.github.io/)
 
-**LinkedIn:** https://www.linkedin.com/in/abdessadek-tagarte-bb79a22a/
+**LinkedIn:** [Abdessadek Tagarte](https://www.linkedin.com/in/abdessadek-tagarte-bb79a22a/)
 
-**GitHub:** https://github.com/Tagarte
+**GitHub:** [@Tagarte](https://github.com/Tagarte)
 
-</div>
-
----
-
-<div align="center">
+<br>
 
 *Build · Learn · Improve*
 
