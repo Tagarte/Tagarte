@@ -1,0 +1,121 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Animated Linux terminal introducing Abdessadek Tagarte and his software engineering projects">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#010409"/>
+    </linearGradient>
+
+    <style>
+      .m {
+        font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+        font-size: 15px;
+      }
+      .p { fill: #22d3ee; }
+      .c { fill: #e6edf3; }
+      .b { fill: #58a6ff; font-weight: 700; }
+      .n { fill: #f0f6fc; font-size: 19px; font-weight: 700; }
+      .d { fill: #8b949e; }
+    </style>
+  </defs>
+
+  <!-- Terminal window -->
+  <rect x="1" y="1" width="898" height="248" rx="12"
+        fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+
+  <path d="M1 13 A12 12 0 0 1 13 1 H887 A12 12 0 0 1 899 13 V40 H1 Z"
+        fill="#161b22"/>
+
+  <circle cx="26" cy="21" r="6.5" fill="#ff5f56"/>
+  <circle cx="48" cy="21" r="6.5" fill="#ffbd2e"/>
+  <circle cx="70" cy="21" r="6.5" fill="#27c93f"/>
+
+  <text x="450" y="26" text-anchor="middle" class="m d" font-size="13">
+    abdessadek@tagarte: ~/projects
+  </text>
+
+  <!-- whoami command -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.04;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="72" class="m">
+      <tspan class="p">abdessadek@tagarte</tspan>
+      <tspan class="c">:~$ whoami</tspan>
+    </text>
+  </g>
+
+  <!-- Identity -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.14;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="98" class="m n">
+      Abdessadek Tagarte
+      <tspan class="d" font-weight="400" font-size="15">
+        | Software Engineering · Backend · Cloud · DevOps
+      </tspan>
+    </text>
+  </g>
+
+  <!-- Project listing command -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.30;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="132" class="m">
+      <tspan class="p">abdessadek@tagarte</tspan>
+      <tspan class="c">:~$ ls projects/</tspan>
+    </text>
+  </g>
+
+  <!-- IoT project -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.42;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="158" class="m">
+      <tspan class="b">iot-supervision-platform/</tspan>
+      <tspan x="370" class="d"># FastAPI · MQTT · TimescaleDB</tspan>
+    </text>
+  </g>
+
+  <!-- DevOps project -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.52;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="182" class="m">
+      <tspan class="b">devops-lab/</tspan>
+      <tspan x="370" class="d"># Jenkins · Docker · Kubernetes · AWS</tspan>
+    </text>
+  </g>
+
+  <!-- BlueLine project -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.62;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="206" class="m">
+      <tspan class="b">Blueline-watch/</tspan>
+      <tspan x="370" class="d"># IoT · Monitoring</tspan>
+    </text>
+  </g>
+
+  <!-- Animated terminal cursor -->
+  <g>
+    <animate attributeName="opacity" calcMode="discrete"
+             values="0;1;0" keyTimes="0;0.72;0.96"
+             dur="14s" repeatCount="indefinite"/>
+    <text x="28" y="232" class="m">
+      <tspan class="p">abdessadek@tagarte</tspan>
+      <tspan class="c">:~$ </tspan>
+      <tspan fill="#e6edf3">
+        █
+        <animate attributeName="fill-opacity"
+                 values="1;0;1" dur="1s"
+                 repeatCount="indefinite"/>
+      </tspan>
+    </text>
+  </g>
+</svg>
